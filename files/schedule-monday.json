@@ -1,0 +1,86 @@
+{
+  "headline": "The Theatre",
+  "subtitle": "Today’s Programme",
+  "sessions": [
+    {
+      "time": "11:00",
+      "dur": "30 min",
+      "title": "Outsmart Adversaries at the Speed of AI and Scale of Cloud",
+      "speaker": "Ed Moore, Gregory Cardiet",
+      "role": "Crowdstrike",
+      "desc": ""
+    },
+    {
+      "time": "12:00",
+      "dur": "30 min",
+      "title": "Breaking the Invisible Barrier: How Through-Glass Technology Revolutionizes FWA Deployment",
+      "speaker": "Neil Chaulk, Adrian Macarthur-King, Willem Verbiest, Anders McKenzie",
+      "role": "",
+      "desc": ""
+    },
+    {
+      "time": "12:30",
+      "dur": "30 min",
+      "title": "How Sovereign AI Capabilities Can Increase European Competitiveness",
+      "speaker": "Dr. Andreas Gentner",
+      "role": "",
+      "desc": ""
+    },
+    {
+      "time": "13:00",
+      "dur": "30 min",
+      "title": "EU Cyber Resilience Act: A European Regulation with Worldwide Impact",
+      "speaker": "Vicent Moret",
+      "role": "",
+      "desc": ""
+    },
+    {
+      "time": "13:30",
+      "dur": "30 min",
+      "title": "Hybrid Cloud in Action: Navigating Sovereignty and Compliance",
+      "speaker": "Alfons Buxo Ferrer, Sue Preston",
+      "role": "",
+      "desc": ""
+    },
+    {
+      "time": "14:30",
+      "dur": "30 min",
+      "title": "Spain as a Worldwide R&D Hub: Transforming Global Research into Competitive Advantage",
+      "speaker": "Soraya Gamonal, Juan Cidugosa",
+      "role": "Government of Spain",
+      "desc": ""
+    },
+    {
+      "time": "15:00",
+      "dur": "30 min",
+      "title": "daily briefing: featuring Duncan Stewart, Paul Lee, Gillian Crossan on Tech AI",
+      "speaker": "",
+      "role": "",
+      "desc": ""
+    },
+    {
+      "time": "16:00",
+      "dur": "30 min",
+      "title": "The Human Element of Agentic AI: Building a Workforce for Humans + Agents",
+      "speaker": "Gillian Crossan, Nishita Henry, Laura Shact, Robin Harwani",
+      "role": "AWS",
+      "desc": ""
+    },
+    {
+      "time": "16:30",
+      "dur": "30 min",
+      "title": "Telco to TechCo: The Path for Sustainable Growth",
+      "speaker": "Jas Jaaj, Peter Corbett, Yosuke Irie",
+      "role": "",
+      "desc": ""
+    },
+    {
+      "time": "17:30",
+      "dur": "30 min",
+      "title": "Powering the AI Era: Delivering Data Centers with Confidence",
+      "speaker": "Girija Krishnamurthy, Michael Flynn, Jas Jaaj, Udayan Mukherjee",
+      "role": "Intel",
+      "desc": ""
+    }
+  ]
+}

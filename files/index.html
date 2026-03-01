@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080, height=1920, initial-scale=1, user-scalable=no">
+<title>Deloitte — Info Point</title>
+<style>
+@font-face { font-family: 'Poppins'; font-style: normal; font-weight: 200; font-display: swap; src: url('vendor/fonts/poppins-200.woff2') format('woff2'); }
+@font-face { font-family: 'Poppins'; font-style: normal; font-weight: 300; font-display: swap; src: url('vendor/fonts/poppins-300.woff2') format('woff2'); }
+@font-face { font-family: 'Poppins'; font-style: normal; font-weight: 400; font-display: swap; src: url('vendor/fonts/poppins-400.woff2') format('woff2'); }
+@font-face { font-family: 'Poppins'; font-style: normal; font-weight: 500; font-display: swap; src: url('vendor/fonts/poppins-500.woff2') format('woff2'); }
+@font-face { font-family: 'Poppins'; font-style: normal; font-weight: 600; font-display: swap; src: url('vendor/fonts/poppins-600.woff2') format('woff2'); }
+@font-face { font-family: 'Poppins'; font-style: normal; font-weight: 700; font-display: swap; src: url('vendor/fonts/poppins-700.woff2') format('woff2'); }
+@font-face { font-family: 'Open Sans'; font-style: normal; font-weight: 700; font-display: swap; src: url('vendor/fonts/open-sans-700.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Open Sans'; font-style: normal; font-weight: 700; font-display: swap; src: url('vendor/fonts/open-sans-700-ext.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'STIX Two Text'; font-style: italic; font-weight: 400; font-display: swap; src: url('vendor/fonts/stix-two-text-italic.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'STIX Two Text'; font-style: italic; font-weight: 400; font-display: swap; src: url('vendor/fonts/stix-two-text-italic-ext.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+</style>
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+:root {
+  --font: 'Poppins', -apple-system, sans-serif;
+  --serif: 'STIX Two Text', 'Georgia', serif;
+  --green: #86BC25;
+  --green-dim: rgba(134,188,37,0.15);
+  --green-glow: rgba(134,188,37,0.35);
+  --overlay-bg: rgba(255,255,255,0.98);
+  --card-bg: #F5F5F5;
+  --card-hover: rgba(0,0,0,0.02);
+  --card-active: rgba(0,0,0,0.04);
+  --card-border: #E5E5E5;
+  --text-1: #1A1A1A;
+  --text-2: #666666;
+  --text-3: #999999;
+  --live: #FF3B30;
+  --live-bg: rgba(255,59,48,0.08);
+  --accent-1: #455EB5;
+  --accent-2: #5643CC;
+  --accent-3: #673FD7;
+  --pill-border: #D0D0D0;
+  --pill-text: #666666;
+  --glass-bg: rgba(0,0,0,0.05);
+  --glass-border: rgba(0,0,0,0.08);
+  --radius-overlay: 32px;
+  --radius-card: 5px;
+  --radius-badge: 99px;
+  --radius-pill: 99px;
+}
+
+html { touch-action: manipulation; }
+html, body {
+  width: 1080px; height: 1920px; overflow: hidden;
+  background: #FFFFFF; font-family: var(--font); color: #000;
+  -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+}
+body { position: relative; }
+
+/* ========== MAP CONTAINER ========== */
+.map-container {
+  position: absolute; inset: 0;
+  transition: transform 0.6s cubic-bezier(0.25,0.1,0.25,1), filter 0.5s cubic-bezier(0.25,0.1,0.25,1);
+  will-change: transform, filter;
+  transform-origin: center center;
+}
+.map-container.zoomed {
+  transform: scale(1.25);
+  filter: blur(20px) brightness(0.7);
+}
+
+/* ========== DELOITTE LOGO ========== */
+.deloitte-logo {
+  position: absolute; top: 1587px; left: 157px;
+  width: 814px; height: auto;
+  pointer-events: none;
+  user-select: none; -webkit-user-select: none;
+}
+
+/* ========== INFO ICON (decorative) ========== */
+.info-icon {
+  position: absolute; top: 119px; left: 400px;
+  width: 280px; height: 280px;
+  pointer-events: none;
+  user-select: none; -webkit-user-select: none;
+  transition: opacity 0.4s cubic-bezier(0.25,0.1,0.25,1);
+}
+.info-icon.hidden { opacity: 0; }
+
+/* ========== BOOTH IMAGE ========== */
+.map-img {
+  position: absolute; top: 615px; left: 76px;
+  width: 928px; height: auto;
+  pointer-events: none;
+  user-select: none; -webkit-user-select: none;
+}
+
+/* ========== HOTSPOT LAYERS ========== */
+.hotspot-dots, .hotspot-labels {
+  position: absolute; inset: 0; pointer-events: none; z-index: 2;
+  transition: opacity 0.4s cubic-bezier(0.25,0.1,0.25,1);
+}
+.hotspot-labels { z-index: 4; }
+.hotspot-dots { z-index: 3; }
+.hotspot-dots.hidden, .hotspot-labels.hidden, .hotspot-lines.hidden {
+  opacity: 0; pointer-events: none;
+}
+.hotspot-lines {
+  position: absolute; inset: 0; width: 1080px; height: 1920px;
+  pointer-events: none; z-index: 2;
+  transition: opacity 0.4s cubic-bezier(0.25,0.1,0.25,1);
+}
+/* Gradient line — fades in from dot, peaks in the middle, fades out at anchor */
+.gradient-line {
+  stroke-width: 2;
+  stroke-linecap: round;
+  animation: line-breathe 3.5s ease-in-out infinite;
+}
+@keyframes line-breathe {
+  0%, 100% { opacity: 0.35; }
+  50% { opacity: 1; }
+}
+
+/* ========== DOT ========== */
+.hotspot-dot-wrap {
+  position: absolute; transform: translate(-50%, -50%);
+  pointer-events: all; cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.hotspot-dot-wrap:active .hotspot-dot {
+  transform: scale(0.85);
+  transition: transform 0.1s ease;
+}
+.hotspot-dot {
+  width: 41px; height: 41px; border-radius: 50%;
+  background: var(--green);
+  box-shadow: 0 0 24px var(--green-glow), 0 0 80px rgba(134,188,37,0.2);
+  position: relative;
+  animation: dot-glow 2s ease-in-out infinite;
+}
+@keyframes dot-glow {
+  0%, 100% { box-shadow: 0 0 24px var(--green-glow), 0 0 80px rgba(134,188,37,0.2); }
+  50% { box-shadow: 0 0 36px rgba(134,188,37,0.5), 0 0 100px rgba(134,188,37,0.3); }
+}
+.hotspot-dot::before, .hotspot-dot::after {
+  content: ''; position: absolute; inset: -12px; border-radius: 50%;
+  border: 2px solid rgba(134,188,37,0.4);
+  animation: pulse 2.4s ease-out infinite;
+}
+.hotspot-dot::after {
+  inset: -28px; animation-delay: 0.5s;
+  border-color: rgba(134,188,37,0.2);
+}
+@keyframes pulse {
+  0% { transform: scale(0.7); opacity: 1; }
+  100% { transform: scale(2); opacity: 0; }
+}
+
+/* ========== LABEL ========== */
+.hotspot-label-wrap {
+  position: absolute; transform: translate(-50%, -100%);
+  padding-bottom: 8px;
+  pointer-events: all; cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.hotspot-label-wrap.below {
+  transform: translate(-50%, 0);
+  padding-bottom: 0; padding-top: 8px;
+}
+.hotspot-label-wrap:active {
+  transform: translate(-50%, -100%) scale(0.96);
+}
+.hotspot-label-wrap.below:active {
+  transform: translate(-50%, 0) scale(0.96);
+}
+.hotspot-label {
+  font-family: var(--serif);
+  font-style: italic; font-weight: 400;
+  font-size: 42px; color: #000;
+  letter-spacing: -0.84px;
+  white-space: nowrap;
+  text-shadow: none;
+  transition: opacity 0.2s;
+}
+
+/* ========== TOUCH RIPPLE ========== */
+.touch-ripple {
+  position: fixed; pointer-events: none; z-index: 9999;
+  width: 120px; height: 120px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(134,188,37,0.2) 0%, rgba(134,188,37,0) 70%);
+  transform: translate(-50%, -50%) scale(0);
+  animation: rippleOut 0.6s cubic-bezier(0.16,1,0.3,1) forwards;
+}
+@keyframes rippleOut {
+  0% { transform: translate(-50%,-50%) scale(0); opacity: 1; }
+  100% { transform: translate(-50%,-50%) scale(1); opacity: 0; }
+}
+
+/* ========== OVERLAY BACKDROP ========== */
+.overlay-backdrop {
+  position: absolute; inset: 0; z-index: 10;
+  pointer-events: none;
+  visibility: hidden;
+  transition: visibility 0s 0.5s; /* hide after panel finishes sliding down */
+}
+.overlay-backdrop.active {
+  pointer-events: all;
+  visibility: visible;
+  transition: visibility 0s; /* show immediately on open */
+}
+.overlay-tap-zone {
+  position: absolute; top: 0; left: 0; right: 0; height: 28%;
+  cursor: pointer;
+}
+
+/* ========== OVERLAY PANEL ========== */
+.overlay-panel {
+  position: absolute; bottom: 0; left: 0; right: 0;
+  height: 72%; background: var(--overlay-bg);
+  border-top-left-radius: var(--radius-overlay);
+  border-top-right-radius: var(--radius-overlay);
+  transform: translateY(100%);
+  /* Close: smooth ease-in slide down */
+  transition: transform 0.45s cubic-bezier(0.4, 0, 0.6, 1);
+  display: flex; flex-direction: column;
+  box-shadow: 0 -8px 60px rgba(0,0,0,0.12), 0 -1px 0 rgba(0,0,0,0.06);
+  overflow: hidden;
+  color: var(--text-1);
+}
+.overlay-backdrop.active .overlay-panel {
+  transform: translateY(0);
+  /* Open: spring slide up */
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ========== OVERLAY HEADER ========== */
+.overlay-header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 32px 52px 0 52px; flex-shrink: 0;
+  position: relative; z-index: 2;
+}
+.back-btn {
+  width: 56px; height: 56px; border-radius: 99px;
+  background: var(--glass-bg); border: 1px solid var(--glass-border);
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; flex-shrink: 0;
+  transition: transform 0.15s cubic-bezier(0.34,1.56,0.64,1), background 0.15s, border-color 0.15s;
+}
+.back-btn:active {
+  transform: scale(0.9);
+  background: rgba(0,0,0,0.08);
+  border-color: rgba(0,0,0,0.12);
+}
+.back-btn svg {
+  width: 20px; height: 20px;
+  stroke: var(--text-2); fill: none; stroke-width: 2;
+  stroke-linecap: round; stroke-linejoin: round;
+  transition: stroke 0.15s;
+}
+.back-btn:active svg { stroke: var(--text-1); }
+
+.section-badge {
+  font-size: 12px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--pill-text); padding: 8px 18px;
+  border: 1px solid var(--pill-border); border-radius: var(--radius-pill);
+  background: rgba(0,0,0,0.02);
+  transition: all 0.3s;
+  max-width: 300px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+
+/* ========== OVERLAY CONTENT ========== */
+.overlay-content {
+  flex: 1; overflow-y: auto; overflow-x: hidden;
+  padding: 36px 52px 90px 52px;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-y: contain;
+}
+.overlay-content::-webkit-scrollbar { display: none; }
+
+/* ========== TYPOGRAPHY ========== */
+.content-headline {
+  font-family: var(--serif);
+  font-style: italic; font-weight: 400;
+  font-size: 60px; line-height: 1.1;
+  letter-spacing: -0.02em; margin-bottom: 12px;
+  color: var(--text-1);
+}
+.content-headline--sans {
+  font-family: 'Open Sans', sans-serif;
+  font-style: normal; font-weight: 700;
+}
+.content-subtitle {
+  font-size: 18px; font-weight: 300; line-height: 1.6;
+  color: var(--text-2); margin-bottom: 28px; white-space: pre-line;
+}
+.content-body {
+  font-size: 17px; font-weight: 300; line-height: 1.75;
+  color: var(--text-2); margin-bottom: 28px; max-width: 860px;
+  white-space: pre-line;
+}
+.content-cta {
+  font-size: 17px; font-weight: 400; color: var(--green);
+  margin-bottom: 40px; white-space: pre-line;
+}
+
+/* ========== STAGGER ANIMATION ========== */
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.anim-in {
+  opacity: 0;
+  animation: fadeSlideUp 0.5s cubic-bezier(0.16,1,0.3,1) forwards;
+}
+
+/* ========== CARDS ========== */
+.card-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.card-grid.single { grid-template-columns: 1fr; }
+.card {
+  background: #FFFFFF;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-card);
+  padding: 26px 24px;
+  cursor: pointer;
+  display: flex; flex-direction: column; gap: 8px;
+  min-height: 110px; position: relative; overflow: hidden;
+  transition: transform 0.2s cubic-bezier(0.34,1.56,0.64,1),
+              background 0.15s,
+              border-color 0.15s,
+              box-shadow 0.2s;
+  will-change: transform;
+}
+.card:active {
+  transform: scale(0.97);
+  background: #F0F0F0;
+  border-color: rgba(0,0,0,0.12);
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+.card.no-press { cursor: default; }
+.card.no-press:active { transform: none; background: #FFFFFF; border-color: var(--card-border); box-shadow: none; }
+
+.card-accent {
+  position: absolute; left: 0; top: 0; bottom: 0; width: 3px;
+  border-radius: 0 2px 2px 0;
+}
+.card-name { font-size: 17px; font-weight: 500; line-height: 1.3; }
+.card.has-accent .card-name,
+.card.has-accent .card-meta,
+.card.has-accent .card-desc { padding-left: 16px; }
+.card-meta { font-size: 14px; color: var(--text-3); font-weight: 300; }
+.card-desc {
+  font-size: 15px; color: var(--text-2); line-height: 1.5; font-weight: 300;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.card-practitioners {
+  font-size: 14px; color: var(--green); font-weight: 500; margin-top: 4px;
+  display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden;
+}
+
+/* Card accent glow on hover for domain cards */
+.card.has-accent::after {
+  content: '';
+  position: absolute; left: 0; top: 0; bottom: 0; width: 40px;
+  opacity: 0; transition: opacity 0.3s;
+  pointer-events: none;
+}
+.card.has-accent:active::after { opacity: 0.3; }
+
+/* ========== CHEVRON ========== */
+.chevron-wrap {
+  display: flex; align-items: center; justify-content: center;
+  width: 36px; height: 36px; border-radius: 50%;
+  background: rgba(0,0,0,0.05);
+  flex-shrink: 0;
+  transition: transform 0.2s cubic-bezier(0.34,1.56,0.64,1), background 0.2s;
+}
+.card:active .chevron-wrap {
+  transform: translateX(3px);
+  background: rgba(0,0,0,0.1);
+}
+.chevron {
+  width: 16px; height: 16px;
+  stroke: var(--text-2); fill: none; stroke-width: 2;
+  stroke-linecap: round; stroke-linejoin: round;
+}
+
+/* ========== THEATRE SESSIONS ========== */
+.session {
+  padding: 26px 0; border-bottom: 1px solid rgba(0,0,0,0.06);
+  display: flex; flex-direction: column; gap: 8px;
+  transition: opacity 0.3s;
+}
+.session:last-child { border-bottom: none; }
+.session-top { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.session-time {
+  font-size: 22px; font-weight: 500; letter-spacing: -0.01em; min-width: 70px;
+  transition: color 0.3s;
+}
+.session-duration {
+  font-size: 12px; font-weight: 400; color: var(--text-3);
+  padding: 4px 12px; border: 1px solid rgba(0,0,0,0.08); border-radius: var(--radius-badge);
+}
+.session-title { font-size: 18px; font-weight: 500; line-height: 1.3; }
+.session-speaker { font-size: 15px; color: var(--text-2); font-weight: 300; }
+.session-desc { font-size: 14px; color: var(--text-3); line-height: 1.6; margin-top: 4px; font-weight: 300; }
+
+/* Completed */
+.session.completed { opacity: 0.35; }
+
+/* Live */
+.session.live {
+  background: var(--live-bg);
+  margin: 0 -52px; padding: 26px 52px;
+  border-radius: 20px; border-bottom: none;
+  position: relative;
+  overflow: hidden;
+}
+.session.live::before {
+  content: '';
+  position: absolute; inset: 0;
+  border: 1px solid rgba(255,59,48,0.2);
+  border-radius: 20px;
+  pointer-events: none;
+}
+.session.live .session-time { color: var(--live); }
+
+/* Live badge */
+.live-badge {
+  font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
+  color: #fff; background: var(--live); padding: 4px 12px; border-radius: var(--radius-badge);
+  position: relative; overflow: hidden;
+  display: inline-flex; align-items: center; gap: 6px;
+}
+.live-badge::before {
+  content: '';
+  width: 6px; height: 6px; border-radius: 50%;
+  background: #fff;
+  animation: liveDot 1.5s ease-in-out infinite;
+}
+@keyframes liveDot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(0.7); }
+}
+.live-badge::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.15) 50%, transparent 100%);
+  animation: liveShimmer 2.5s ease-in-out infinite;
+}
+@keyframes liveShimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+/* Up Next badge */
+.upnext-badge {
+  font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--green); background: var(--green-dim); padding: 4px 12px; border-radius: var(--radius-badge);
+}
+
+/* ========== DETAIL SLIDE ========== */
+.detail-slide {
+  position: absolute; inset: 0; background: #FFFFFF;
+  display: flex; flex-direction: column;
+  transform: translateX(100%);
+  transition: transform 0.4s cubic-bezier(0.16,1,0.3,1);
+  z-index: 5;
+  border-top-left-radius: var(--radius-overlay);
+  border-top-right-radius: var(--radius-overlay);
+}
+.detail-slide.active { transform: translateX(0); }
+
+/* ========== UTILITIES ========== */
+.divider { height: 1px; background: rgba(0,0,0,0.07); margin: 12px 0 28px 0; }
+.spacer { height: 28px; }
+.tech-note {
+  font-size: 14px; color: var(--text-3); line-height: 1.6; font-weight: 300;
+  font-style: italic;
+  margin-top: 28px; padding-top: 24px;
+  border-top: 1px solid rgba(0,0,0,0.06);
+}
+
+/* ========== SOLUTION COUNT PILL ========== */
+.count-pill {
+  display: inline-flex; align-items: center; justify-content: center;
+  font-size: 13px; font-weight: 500; color: var(--pill-text);
+  background: rgba(0,0,0,0.02);
+  border: 1px solid var(--pill-border);
+  border-radius: var(--radius-pill);
+  padding: 2px 12px; min-width: 28px;
+}
+
+/* ========== CASE STUDY BADGE ========== */
+.case-badge {
+  display: inline-flex; align-items: center; gap: 5px;
+  font-size: 12px; font-weight: 400; color: var(--text-3);
+  padding-left: 16px;
+}
+.case-badge svg {
+  width: 12px; height: 12px; stroke: var(--text-3); fill: none; stroke-width: 2;
+  stroke-linecap: round; stroke-linejoin: round;
+}
+
+/* ========== SCROLL FADE ========== */
+.overlay-panel::after {
+  content: '';
+  position: absolute; bottom: 0; left: 0; right: 0; height: 90px;
+  background: linear-gradient(to bottom, transparent, var(--overlay-bg));
+  pointer-events: none; z-index: 3;
+  border-bottom-left-radius: 0; border-bottom-right-radius: 0;
+}
+
+/* ========== HANDLE BAR ========== */
+.handle-bar {
+  width: 44px; height: 4px; border-radius: 2px;
+  background: rgba(0,0,0,0.12);
+  margin: 14px auto 0; flex-shrink: 0;
+}
+
+/* ========== DOMAIN CARD GLOW ========== */
+.domain-glow {
+  position: absolute; left: -10px; top: 50%; width: 20px; height: 60%;
+  transform: translateY(-50%);
+  filter: blur(15px);
+  opacity: 0;
+  transition: opacity 0.3s;
+  pointer-events: none;
+  border-radius: 50%;
+}
+.card:active .domain-glow { opacity: 0.5; }
+
+@media (pointer: coarse) {
+  html { touch-action: manipulation; }
+}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="vendor/react.production.min.js"></script>
+<script src="vendor/react-dom.production.min.js"></script>
+<script src="vendor/babel.min.js"></script>
+<script type="text/babel">
+const {useState, useEffect, useCallback, useRef, useMemo} = React;
+
+/* ========== DATA ========== */
+const DATA = {
+  harmonicity: {
+    headline: "HarmoniCity",
+    subtitle: "Infrastructure made interactive.\nDecisions made tangible.",
+    body: "Place an infrastructure tile on the screen and explore how connected decisions shape smarter cities. Each tile represents a real infrastructure point \u2014 hospitals, energy grids, transport networks, data centres. Move them, connect them, and discover how one decision ripples across an entire ecosystem.",
+    cta: "",
+    domains: [
+      { id:"comms", name:"Communications", color:"#7B61FF", assets:[
+        {name:"Communications Infrastructure",desc:"Fibre, 5G/6G, and satellite connectivity reaching every premise.",cases:2},
+        {name:"Cyber Infrastructure",desc:"Security-by-design protecting the city\u2019s digital backbone.",cases:2},
+        {name:"Data Centres",desc:"Clean-powered facilities anchoring cloud, AI, and internet services.",cases:2},
+        {name:"AI Infrastructure",desc:"Purpose-built compute for training and inference at scale.",cases:2},
+        {name:"Storefronts & Offices",desc:"Connected commercial spaces with fibre, 5G, and edge computing.",cases:2},
+        {name:"Business & Ops Support",desc:"Redundant fibre routes keeping connectivity stable during surges.",cases:2},
+        {name:"Network Ops & Urban Command",desc:"The nerve centre unifying real-time data across the city.",cases:2},
+        {name:"Satellite Connectivity",desc:"Extending coverage where fibre and 5G cannot reach.",cases:2},
+        {name:"AI Planning & Digital Twin",desc:"Test scenarios before building. AI guiding transport, housing, and power.",cases:2}
+      ]},
+      { id:"social", name:"Social Infrastructure", color:"#E85D75", assets:[
+        {name:"Stadiums",desc:"Flexible community hubs for sport, concerts, and civic gatherings.",cases:2},
+        {name:"Hospitals & Health Care",desc:"AI-enabled care powered by 5G. Telehealth and remote monitoring.",cases:2},
+        {name:"Households",desc:"Connected homes with fibre, 5G, smart security, and energy management.",cases:1},
+        {name:"Real Estate",desc:"Tech-ready commercial buildings with carrier-grade fibre.",cases:1},
+        {name:"Schools",desc:"Talent hubs partnering with industry on networking and AI skills.",cases:1},
+        {name:"Parks & Entertainment",desc:"Vibrant destinations through connectivity and smart technology.",cases:1}
+      ]},
+      { id:"transport", name:"Transport", color:"#50C878", assets:[
+        {name:"Airports",desc:"Multi-modal gateways with AI scanners, biometrics, and clean energy.",cases:2},
+        {name:"Roads & Highways",desc:"Connectivity corridors with sensing, predictive maintenance, smart signals.",cases:2},
+        {name:"Seaports",desc:"Automated cargo handling and AI-powered command centres.",cases:2},
+        {name:"Trains & Railways",desc:"Real-time dashboards, integrated ticketing, predictive maintenance.",cases:2}
+      ]},
+      { id:"energy", name:"Energy", color:"#F5A623", assets:[
+        {name:"Energy Grid",desc:"Smart generation with battery storage and IoT controls.",cases:2},
+        {name:"Gas & Water Utilities",desc:"Monitored pipelines and smart storage. Sensors detect leaks.",cases:2},
+        {name:"Renewable Energy",desc:"Offshore wind and distributed solar integrating into the urban grid.",cases:2}
+      ]},
+      { id:"water", name:"Water & Sanitation", color:"#45B7D1", assets:[
+        {name:"Waste Management",desc:"Sensor-tracked circular economy with AI-optimised collection.",cases:1},
+        {name:"IoT Sensor Networks",desc:"Real-time monitoring with predictive maintenance and adaptive capacity.",cases:2}
+      ]},
+      { id:"cities", name:"Cities & Government", color:"#4A90D9", assets:[
+        {name:"Disaster Preparedness",desc:"Emergency coordination with 24/7 nerve centre and mass alerts.",cases:2}
+      ]}
+    ]
+  },
+  shifted: {
+    headline: "SHIFTED",
+    year: "2026",
+    techline: "Computer vision, LED sphere, perspex, diffusion film, real-time point cloud rendering",
+    body: "Shifted is a live spatial installation in which eight cameras, mounted in a ring above a 360-degree LED sphere, translate the movement of visitors into dynamic point clouds. Bodies appear as luminous traces \u2014 fragmented, dispersed, constantly reforming. The front arc is screened behind clear perspex layered with 25mm reeded diffusion film; from a fixed position the image resists recognition. Only by moving does the distortion resolve, and the self emerge obliquely in real time. Nothing is recorded. Nothing persists.",
+    body2: "The work proposes that clarity is not given; it is negotiated. The tension between visibility and obscurity, self and system, analogue and digital, creates the conditions for understanding. By requiring the viewer to shift perspective in order to see, Shifted suggests that opposition is not an obstacle but a generative force \u2014 that within dichotomy lies opportunity."
+  },
+  hubs: {
+    headline: "Solutions",
+    subtitle: "Live demonstrations and conversations with Deloitte practitioners.",
+    list: [
+      {id:"ai",name:"AI",desc:"Agentic AI, subscriber intelligence, and enterprise-scale transformation.",count:4,solutions:[
+        {name:"Agentic AI Blueprint",desc:"Move from AI vision to practical execution across the eTOM framework.",people:"Elisabete Pereira, Pedro Miranda"},
+        {name:"Subscriber Activate",desc:"Micro-segments, simulated offers, predicted ROI, real-time budget reallocation.",people:"Parker Hondel, Victor Martin, Javier Echaniz"},
+        {name:"Zora AI\u2122",desc:"Ready-to-deploy agentic digital workers with deep industry knowledge.",people:"Alvaro Ortin, Mireia Luengo, Carmen Carrion"},
+        {name:"AI Navigator",desc:"From fragmented pilots to end-to-end transformation in one platform.",people:"Carys Petrie, Matthew Witt, Todd Beilis, +4"}
+      ]},
+      {id:"operate",name:"Operate",desc:"Managed services across identity, cyber, and operations.",count:4,solutions:[
+        {name:"Digital Identity",desc:"Fully managed identity security across the entire lifecycle.",people:"Javier Arlanzon, Armando Machuca, Jaime Romero"},
+        {name:"MXDR",desc:"24/7 cyber threat detection combining AI automation with continuous monitoring.",people:"Javier Arlanzon, Armando Machuca, Jaime Romero"},
+        {name:"Cyber Operate",desc:"EMEA Cybersphere Centre and SOAR+ automation platform.",people:"Javier Arlanzon, Armando Machuca, Jaime Romero"},
+        {name:"Olympic & Paralympic Games",desc:"Operational technology and cyber resilience for major global events.",people:"Javier Arlanzon, Armando Machuca, Jaime Romero"}
+      ]},
+      {id:"ibm",name:"IBM Alliance",desc:"IBM platforms combined with Deloitte industry expertise.",count:2,solutions:[
+        {name:"Deloitte Sense",desc:"AI governance and model monitoring powered by IBM OpenPages and watsonx.",people:""},
+        {name:"Agentic Orchestration",desc:"Secure enterprise agentic AI with centralised governance on watsonx Orchestrate.",people:""}
+      ]},
+      {id:"other",name:"Partner Solutions",desc:"Relationship intelligence, network performance, and regulation.",count:2,solutions:[
+        {name:"DOTi \u2014 Relationship 360",desc:"AI agent connecting relationship, client, and sales intelligence in real time.",people:"Emily X Le"},
+        {name:"Ookla Speedtest Certified",desc:"Data-driven venue connectivity evaluation and network analysis.",people:"Pedro Sanguinho"}
+      ]}
+    ]
+  },
+  about: {
+    headline: "About This Space",
+    body: "A space designed to shift your perspective. Here, corporate meets organic, digital meets physical, and the unexpected contrasts are the point. Step in, explore, and discover what happens when different worlds collide \u2014 a place to meet, talk, and rethink what connection really means."
+  },
+  theatre: {
+    headline: "The Theatre",
+    subtitle: "Today\u2019s Programme",
+    sessions: [
+      {time:"09:30",dur:"20 min",title:"Opening: The Connected City",speaker:"Doug Sutherland",role:"Global TMT Lead",desc:"Setting the vision for HarmoniCity and the week ahead."},
+      {time:"10:15",dur:"25 min",title:"Agentic AI in Telecoms",speaker:"Elisabete Pereira",role:"AI & Data Lead",desc:"How agentic blueprints are reshaping operator workflows."},
+      {time:"11:00",dur:"20 min",title:"Subscriber Intelligence at Scale",speaker:"Parker Hondel",role:"Converge Lead",desc:"From micro-segments to real-time activation."},
+      {time:"11:45",dur:"30 min",title:"Cyber Resilience for Critical Infrastructure",speaker:"Javier Arlanzon",role:"Cyber Lead",desc:"Protecting the systems cities depend on."},
+      {time:"13:00",dur:"20 min",title:"Digital Twins for Urban Planning",speaker:"Emma van der Molen",role:"Smart Cities",desc:"Test before you build. Simulate before you commit."},
+      {time:"14:00",dur:"25 min",title:"Network of the Future",speaker:"Pedro Miranda",role:"Network Advisory",desc:"From NOC automation to autonomous operations."},
+      {time:"15:00",dur:"20 min",title:"IBM x Deloitte: Governing AI at Scale",speaker:"TBC",role:"IBM Alliance",desc:"Deloitte Sense and agentic orchestration in practice."},
+      {time:"16:00",dur:"30 min",title:"Panel: Building Cities That Think",speaker:"Multiple",role:"Cross-practice",desc:"Infrastructure leaders debate the connected city."}
+    ]
+  }
+};
+
+/* ========== HOTSPOTS (pixel coordinates from Figma, 1080x1920) ========== */
+const HOTSPOTS = [
+  {id:"about",       label:"About the space", dotPos:{x:228,y:690},  labelPos:{x:228,y:665},  anchorPos:{x:390,y:850}},
+  {id:"hubs",        label:"Solutions",        dotPos:{x:890,y:632},  labelPos:{x:890,y:607},  anchorPos:{x:733,y:819}},
+  {id:"theatre",     label:"Theatre",          dotPos:{x:215,y:1224}, labelPos:{x:215,y:1249}, anchorPos:{x:379,y:972},  below:true},
+  {id:"harmonicity", label:"HarmoniCity",      dotPos:{x:701,y:1167}, labelPos:{x:701,y:1192}, anchorPos:{x:660,y:981},  below:true},
+  {id:"shifted",     label:"Shifted",          dotPos:{x:924,y:1077}, labelPos:{x:924,y:1102}, anchorPos:{x:903,y:960},  below:true}
+];
+
+/* ========== ICONS ========== */
+function BackArrow() {
+  return <svg viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>;
+}
+function ChevronIcon() {
+  return <svg className="chevron" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>;
+}
+function CaseIcon() {
+  return <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>;
+}
+
+/* ========== TOUCH RIPPLE SYSTEM ========== */
+function useTouchRipple() {
+  const spawnRipple = useCallback((e) => {
+    const touch = e.touches ? e.touches[0] : e;
+    const el = document.createElement('div');
+    el.className = 'touch-ripple';
+    el.style.left = touch.clientX + 'px';
+    el.style.top = touch.clientY + 'px';
+    document.body.appendChild(el);
+    el.addEventListener('animationend', () => el.remove());
+  }, []);
+  return spawnRipple;
+}
+
+/* ========== STAGGER HELPER ========== */
+function Stagger({ children, baseDelay = 0, increment = 60 }) {
+  return React.Children.map(children, (child, i) => {
+    if (!React.isValidElement(child)) return child;
+    return React.cloneElement(child, {
+      className: (child.props.className || '') + ' anim-in',
+      style: {
+        ...child.props.style,
+        animationDelay: `${baseDelay + i * increment}ms`,
+      }
+    });
+  });
+}
+
+/* ========== SECTION OVERLAYS ========== */
+function HarmoniCityOverlay({ onDomain }) {
+  const d = DATA.harmonicity;
+  return <>
+    <h1 className="content-headline anim-in">{d.headline}</h1>
+    <p className="content-subtitle anim-in" style={{animationDelay:'60ms'}}>{d.subtitle}</p>
+    <p className="content-body anim-in" style={{animationDelay:'120ms'}}>{d.body}</p>
+    {d.cta && <p className="content-cta anim-in" style={{animationDelay:'180ms'}}>{d.cta}</p>}
+    <div className="divider anim-in" style={{animationDelay:'220ms'}} />
+    <div className="card-grid">
+      <Stagger baseDelay={260} increment={70}>
+        {d.domains.map(dom => (
+          <div key={dom.id} className="card has-accent" onClick={() => onDomain(dom)}>
+            <div className="card-accent" style={{background: dom.color}} />
+            <div className="domain-glow" style={{background: dom.color}} />
+            <div className="card-name">{dom.name}</div>
+            <div className="card-meta">{dom.assets.length} asset{dom.assets.length !== 1 ? 's' : ''}</div>
+          </div>
+        ))}
+      </Stagger>
+    </div>
+  </>;
+}
+
+function HarmoniCityDetail({ domain }) {
+  return <>
+    <h1 className="content-headline content-headline--sans anim-in">{domain.name}</h1>
+    <div className="spacer" />
+    <div className="card-grid single">
+      <Stagger baseDelay={100} increment={60}>
+        {domain.assets.map((a, i) => (
+          <div key={i} className="card has-accent no-press">
+            <div className="card-accent" style={{background: domain.color}} />
+            <div className="card-name">{a.name}</div>
+            <div className="card-desc" style={{paddingLeft:16}}>{a.desc}</div>
+            {a.cases > 0 && (
+              <div className="case-badge">
+                <CaseIcon />
+                {a.cases} case stud{a.cases === 1 ? 'y' : 'ies'}
+              </div>
+            )}
+          </div>
+        ))}
+      </Stagger>
+    </div>
+  </>;
+}
+
+function HubsOverlay({ onHub }) {
+  const d = DATA.hubs;
+  return <>
+    <h1 className="content-headline anim-in">{d.headline}</h1>
+    <p className="content-subtitle anim-in" style={{animationDelay:'60ms'}}>{d.subtitle}</p>
+    <div className="spacer" />
+    <div className="card-grid single">
+      <Stagger baseDelay={150} increment={80}>
+        {d.list.map(hub => (
+          <div key={hub.id} className="card" onClick={() => onHub(hub)}
+               style={{flexDirection:'row', alignItems:'center', justifyContent:'space-between', gap: 16}}>
+            <div style={{display:'flex', flexDirection:'column', gap: 4, flex: 1, minWidth: 0}}>
+              <div className="card-name">{hub.name}</div>
+              <div className="card-desc" style={{WebkitLineClamp:1}}>{hub.desc}</div>
+              <div className="card-meta">{hub.count} solution{hub.count !== 1 ? 's' : ''}</div>
+            </div>
+            <div className="chevron-wrap">
+              <ChevronIcon />
+            </div>
+          </div>
+        ))}
+      </Stagger>
+    </div>
+  </>;
+}
+
+function HubDetail({ hub }) {
+  return <>
+    <h1 className="content-headline anim-in">{hub.name}</h1>
+    <p className="content-subtitle anim-in" style={{animationDelay:'60ms'}}>{hub.desc}</p>
+    <div className="spacer" />
+    <div className="card-grid single">
+      <Stagger baseDelay={120} increment={70}>
+        {hub.solutions.map((s, i) => (
+          <div key={i} className="card no-press">
+            <div className="card-name">{s.name}</div>
+            <div className="card-desc">{s.desc}</div>
+            {s.people && <div className="card-practitioners">{s.people}</div>}
+          </div>
+        ))}
+      </Stagger>
+    </div>
+  </>;
+}
+
+function useTheatreSchedule() {
+  const [schedule, setSchedule] = React.useState(DATA.theatre);
+
+  React.useEffect(() => {
+    const DAYS = ['sunday','monday','tuesday','wednesday','thursday','friday','saturday'];
+    function load() {
+      const day = DAYS[new Date().getDay()];
+      fetch('schedule-' + day + '.json?t=' + Date.now())
+        .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(data => { if (data && data.sessions) setSchedule(data); })
+        .catch(() => {/* keep current / fallback */});
+    }
+    load();
+    const id = setInterval(load, 300000);
+    return () => clearInterval(id);
+  }, []);
+
+  return schedule;
+}
+
+function useSessionStatuses(sessions) {
+  const [statuses, setStatuses] = React.useState([]);
+
+  React.useEffect(() => {
+    if (!sessions || !sessions.length) return;
+    function compute() {
+      const now = new Date();
+      return sessions.map(s => {
+        const [h, m] = s.time.split(':').map(Number);
+        const start = new Date(now); start.setHours(h, m, 0, 0);
+        const durMin = parseInt(s.dur, 10) || 0;
+        const end = new Date(start.getTime() + durMin * 60000);
+        if (now >= end) return 'completed';
+        if (now >= start) return 'live';
+        return 'upcoming';
+      });
+    }
+    setStatuses(compute());
+    const id = setInterval(() => setStatuses(compute()), 30000);
+    return () => clearInterval(id);
+  }, [sessions]);
+
+  return statuses;
+}
+
+function TheatreOverlay() {
+  const d = useTheatreSchedule();
+  const statuses = useSessionStatuses(d.sessions);
+  const firstUpcoming = statuses.findIndex(x => x === 'upcoming');
+  return <>
+    <h1 className="content-headline anim-in">{d.headline}</h1>
+    <p className="content-subtitle anim-in" style={{animationDelay:'60ms'}}>{d.subtitle}</p>
+    <div className="spacer" />
+    <Stagger baseDelay={120} increment={70}>
+      {d.sessions.map((s, i) => {
+        const st = statuses[i] || 'upcoming';
+        return (
+        <div key={i} className={`session ${st}`}>
+          <div className="session-top">
+            <span className="session-time">{s.time}</span>
+            <span className="session-duration">{s.dur}</span>
+            {st === 'live' && <span className="live-badge">Live Now</span>}
+            {st === 'upcoming' && i === firstUpcoming && <span className="upnext-badge">Up Next</span>}
+          </div>
+          <div className="session-title">{s.title}</div>
+          {(s.speaker || s.role) && <div className="session-speaker">{[s.speaker, s.role].filter(Boolean).join(' \u00b7 ')}</div>}
+          {s.desc && <div className="session-desc">{s.desc}</div>}
+        </div>
+        );
+      })}
+    </Stagger>
+  </>;
+}
+
+function ShiftedOverlay() {
+  const d = DATA.shifted;
+  return <>
+    <h1 className="content-headline anim-in">{d.headline}</h1>
+    <p className="content-subtitle anim-in" style={{animationDelay:'60ms'}}>{d.year}</p>
+    <p className="content-body anim-in" style={{animationDelay:'120ms', fontStyle:'italic', color:'var(--text-3)', fontSize:'15px'}}>{d.techline}</p>
+    <p className="content-body anim-in" style={{animationDelay:'180ms'}}>{d.body}</p>
+    <p className="content-body anim-in" style={{animationDelay:'240ms'}}>{d.body2}</p>
+  </>;
+}
+
+function AboutOverlay() {
+  const d = DATA.about;
+  return <>
+    <h1 className="content-headline anim-in">{d.headline}</h1>
+    <div className="spacer" />
+    <p className="content-body anim-in" style={{animationDelay:'80ms'}}>{d.body}</p>
+  </>;
+}
+
+/* ========== MAIN APP ========== */
+function App() {
+  const [activeSection, setActiveSection] = useState(null);
+  const [detail, setDetail] = useState(null);
+  const [idle, setIdle] = useState(true);
+  const idleTimer = useRef(null);
+  const contentRef = useRef(null);
+  const detailContentRef = useRef(null);
+  const spawnRipple = useTouchRipple();
+
+  const resetIdle = useCallback(() => {
+    setIdle(false);
+    clearTimeout(idleTimer.current);
+    idleTimer.current = setTimeout(() => {
+      setActiveSection(null);
+      setDetail(null);
+      setIdle(true);
+    }, 90000);
+  }, []);
+
+  useEffect(() => {
+    const h = (e) => {
+      resetIdle();
+      spawnRipple(e);
+    };
+    window.addEventListener('touchstart', h, { passive: true });
+    window.addEventListener('mousedown', h);
+    return () => {
+      window.removeEventListener('touchstart', h);
+      window.removeEventListener('mousedown', h);
+    };
+  }, [resetIdle, spawnRipple]);
+
+  // Reset scroll when detail changes
+  useEffect(() => {
+    if (detailContentRef.current) {
+      detailContentRef.current.scrollTop = 0;
+    }
+  }, [detail]);
+
+  // Reset scroll when section changes
+  useEffect(() => {
+    if (contentRef.current) {
+      contentRef.current.scrollTop = 0;
+    }
+  }, [activeSection]);
+
+  const openSection = (id) => {
+    resetIdle();
+    setDetail(null);
+    setActiveSection(id);
+  };
+
+  const close = () => {
+    setDetail(null);
+    setActiveSection(null);
+  };
+
+  const goBack = () => {
+    if (detail) {
+      setDetail(null);
+    } else {
+      close();
+    }
+  };
+
+  const sectionLabel = () => {
+    if (!activeSection) return '';
+    if (activeSection === 'harmonicity') return detail ? detail.data.name : 'HarmoniCity';
+    if (activeSection === 'hubs') return detail ? detail.data.name : 'Solutions';
+    if (activeSection === 'theatre') return 'Theatre';
+    if (activeSection === 'shifted') return 'Shifted';
+    if (activeSection === 'about') return 'About';
+    return '';
+  };
+
+  const renderContent = () => {
+    if (activeSection === 'harmonicity') return <HarmoniCityOverlay onDomain={dom => setDetail({type:'domain', data:dom})} />;
+    if (activeSection === 'hubs') return <HubsOverlay onHub={hub => setDetail({type:'hub', data:hub})} />;
+    if (activeSection === 'theatre') return <TheatreOverlay />;
+    if (activeSection === 'shifted') return <ShiftedOverlay />;
+    if (activeSection === 'about') return <AboutOverlay />;
+    return null;
+  };
+
+  const renderDetail = () => {
+    if (!detail) return null;
+    if (detail.type === 'domain') return <HarmoniCityDetail domain={detail.data} />;
+    if (detail.type === 'hub') return <HubDetail hub={detail.data} />;
+    return null;
+  };
+
+  const isOpen = activeSection !== null;
+
+  return <>
+    {/* Map Background */}
+    <div className={`map-container ${isOpen ? 'zoomed' : ''}`}>
+      {/* Info icon — decorative */}
+      <img className={`info-icon ${isOpen ? 'hidden' : ''}`} src="info-icon.svg" alt="" draggable={false} />
+
+      {/* Deloitte logo */}
+      <img className="deloitte-logo" src="deloitte-logo.svg" alt="Deloitte" draggable={false} />
+
+      {/* Static booth image */}
+      <img className="map-img" src="booth.png" alt="" draggable={false} />
+
+      {/* Hotspot dots */}
+      <div className={`hotspot-dots ${isOpen ? 'hidden' : ''}`}>
+        {HOTSPOTS.map((h, i) => (
+          <div key={h.id} className="hotspot-dot-wrap"
+               style={{left: h.dotPos.x + 'px', top: h.dotPos.y + 'px'}}
+               onClick={() => openSection(h.id)}>
+            <div className="hotspot-dot" style={{animationDelay: (i * 0.3) + 's'}} />
+          </div>
+        ))}
+      </div>
+
+      {/* Leader lines with animated pulse */}
+      <svg className={`hotspot-lines ${isOpen ? 'hidden' : ''}`}
+           viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          {HOTSPOTS.map(h => (
+            <linearGradient key={h.id} id={`lg-${h.id}`} gradientUnits="userSpaceOnUse"
+              x1={h.dotPos.x} y1={h.dotPos.y} x2={h.anchorPos.x} y2={h.anchorPos.y}>
+              <stop offset="0%"   stopColor="#86BC25" stopOpacity="0" />
+              <stop offset="15%"  stopColor="#86BC25" stopOpacity="0.25" />
+              <stop offset="45%"  stopColor="#86BC25" stopOpacity="1" />
+              <stop offset="55%"  stopColor="#86BC25" stopOpacity="1" />
+              <stop offset="85%"  stopColor="#86BC25" stopOpacity="0.25" />
+              <stop offset="100%" stopColor="#86BC25" stopOpacity="0" />
+            </linearGradient>
+          ))}
+        </defs>
+        {HOTSPOTS.map((h, i) => (
+          <line key={h.id}
+                x1={h.dotPos.x} y1={h.dotPos.y}
+                x2={h.anchorPos.x} y2={h.anchorPos.y}
+                stroke={`url(#lg-${h.id})`}
+                className="gradient-line"
+                style={{animationDelay: (i * 0.6) + 's'}} />
+        ))}
+      </svg>
+
+      {/* Labels — clickable, with breathing animation */}
+      <div className={`hotspot-labels ${isOpen ? 'hidden' : ''}`}>
+        {HOTSPOTS.map((h, i) => (
+          <div key={h.id} className={`hotspot-label-wrap ${h.below ? 'below' : ''}`}
+               style={{left: h.labelPos.x + 'px', top: h.labelPos.y + 'px',
+                       animationDelay: (i * 0.4) + 's'}}
+               onClick={() => openSection(h.id)}>
+            <span className="hotspot-label">{h.label}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+
+    {/* Overlay */}
+    <div className={`overlay-backdrop ${isOpen ? 'active' : ''}`}>
+      <div className="overlay-tap-zone" onClick={close} />
+      <div className="overlay-panel">
+        <div className="handle-bar" />
+        <div className="overlay-header">
+          <div className="back-btn" onClick={goBack}><BackArrow /></div>
+          <div className="section-badge">{sectionLabel()}</div>
+        </div>
+        <div className="overlay-content" ref={contentRef} key={activeSection + (detail ? '-d' : '')}>
+          {renderContent()}
+        </div>
+
+        {/* Detail Slide */}
+        <div className={`detail-slide ${detail ? 'active' : ''}`}>
+          <div className="handle-bar" />
+          <div className="overlay-header">
+            <div className="back-btn" onClick={() => setDetail(null)}><BackArrow /></div>
+            <div className="section-badge">{detail ? detail.data.name : ''}</div>
+          </div>
+          <div className="overlay-content" ref={detailContentRef} key={detail ? (detail.data.id || detail.data.name) : 'x'}>
+            {renderDetail()}
+          </div>
+        </div>
+      </div>
+    </div>
+  </>;
+}
+
+ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+</script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&amp;display=swap');
+    </style>
+    <clipPath id="clip-card-0"><rect x="52" y="762" width="976" height="125" rx="16" ry="16"/></clipPath>
+    <clipPath id="clip-card-1"><rect x="52" y="905" width="976" height="125" rx="16" ry="16"/></clipPath>
+    <clipPath id="clip-card-2"><rect x="52" y="1048" width="976" height="125" rx="16" ry="16"/></clipPath>
+    <clipPath id="clip-card-3"><rect x="52" y="1191" width="976" height="125" rx="16" ry="16"/></clipPath>
+  </defs>
+  <rect width="1080" height="1920" fill="#F5F5F7"/>
+  <rect x="0" y="538" width="1080" height="1382" rx="32" ry="32" fill="#FEFEFE"/>
+  <rect x="0" y="570" width="1080" height="1350" fill="#FEFEFE"/>
+  <rect x="518" y="552" width="44" height="4" rx="2" ry="2" fill="#E6E6E6"/>
+  <circle cx="80" cy="630" r="28" fill="#F5F5F5" stroke="#F0F0F0" stroke-width="1"/>
+  <polyline points="82,624 74,630 82,636" stroke="#8C8C8C" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="929.36" y="614" width="98.64" height="32" rx="24" ry="24" fill="#FAFAFA" stroke="#ECECEC" stroke-width="1"/>
+  <text x="978.6800000000001" y="634" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="12" font-weight="600" letter-spacing="0.1em" fill="#A0A0A0">TRANSPORT</text>
+  <text x="52" y="734" font-family="'Open Sans', sans-serif" font-size="40" font-weight="700" letter-spacing="-0.02em" fill="#1A1A1A">Transport</text>
+  <rect x="52" y="762" width="976" height="125" rx="16" ry="16" fill="#F9F9F9" stroke="#EDEDED" stroke-width="1"/>
+  <rect x="52" y="762" width="3" height="125" fill="#50C878" clip-path="url(#clip-card-0)"/>
+  <text x="95" y="805" font-family="'Open Sans', sans-serif" font-size="17" font-weight="600" fill="#1A1A1A">Airports</text>
+    <text x="95" y="835" font-family="'Open Sans', sans-serif" font-size="15" font-weight="400" fill="#727272">Multi-modal gateways with AI scanners, biometrics, and clean energy.</text>
+  <svg x="95" y="847" width="12" height="12" viewBox="0 0 24 24" fill="none">
+      <path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z" stroke="#A0A0A0" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z" stroke="#A0A0A0" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  <text x="113" y="857" font-family="'Open Sans', sans-serif" font-size="12" font-weight="500" fill="#A0A0A0">2 case studies</text>
+  <rect x="52" y="905" width="976" height="125" rx="16" ry="16" fill="#F9F9F9" stroke="#EDEDED" stroke-width="1"/>
+  <rect x="52" y="905" width="3" height="125" fill="#50C878" clip-path="url(#clip-card-1)"/>
+  <text x="95" y="948" font-family="'Open Sans', sans-serif" font-size="17" font-weight="600" fill="#1A1A1A">Roads &amp; Highways</text>
+    <text x="95" y="978" font-family="'Open Sans', sans-serif" font-size="15" font-weight="400" fill="#727272">Connectivity corridors with sensing, predictive maintenance, smart signals.</text>
+  <svg x="95" y="990" width="12" height="12" viewBox="0 0 24 24" fill="none">
+      <path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z" stroke="#A0A0A0" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z" stroke="#A0A0A0" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  <text x="113" y="1000" font-family="'Open Sans', sans-serif" font-size="12" font-weight="500" fill="#A0A0A0">2 case studies</text>
+  <rect x="52" y="1048" width="976" height="125" rx="16" ry="16" fill="#F9F9F9" stroke="#EDEDED" stroke-width="1"/>
+  <rect x="52" y="1048" width="3" height="125" fill="#50C878" clip-path="url(#clip-card-2)"/>
+  <text x="95" y="1091" font-family="'Open Sans', sans-serif" font-size="17" font-weight="600" fill="#1A1A1A">Seaports</text>
+    <text x="95" y="1121" font-family="'Open Sans', sans-serif" font-size="15" font-weight="400" fill="#727272">Automated cargo handling and AI-powered command centres.</text>
+  <svg x="95" y="1133" width="12" height="12" viewBox="0 0 24 24" fill="none">
+      <path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z" stroke="#A0A0A0" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z" stroke="#A0A0A0" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  <text x="113" y="1143" font-family="'Open Sans', sans-serif" font-size="12" font-weight="500" fill="#A0A0A0">2 case studies</text>
+  <rect x="52" y="1191" width="976" height="125" rx="16" ry="16" fill="#F9F9F9" stroke="#EDEDED" stroke-width="1"/>
+  <rect x="52" y="1191" width="3" height="125" fill="#50C878" clip-path="url(#clip-card-3)"/>
+  <text x="95" y="1234" font-family="'Open Sans', sans-serif" font-size="17" font-weight="600" fill="#1A1A1A">Trains &amp; Railways</text>
+    <text x="95" y="1264" font-family="'Open Sans', sans-serif" font-size="15" font-weight="400" fill="#727272">Real-time dashboards, integrated ticketing, predictive maintenance.</text>
+  <svg x="95" y="1276" width="12" height="12" viewBox="0 0 24 24" fill="none">
+      <path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z" stroke="#A0A0A0" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z" stroke="#A0A0A0" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  <text x="113" y="1286" font-family="'Open Sans', sans-serif" font-size="12" font-weight="500" fill="#A0A0A0">2 case studies</text>
+</svg>

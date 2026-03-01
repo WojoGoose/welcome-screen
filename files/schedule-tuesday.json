@@ -1,0 +1,102 @@
+{
+  "headline": "The Theatre",
+  "subtitle": "Today’s Programme",
+  "sessions": [
+    {
+      "time": "09:30",
+      "dur": "30 min",
+      "title": "Smart Fleet Tracking: Building Intelligence into Connected Logistics Networks",
+      "speaker": "Karsten Schmidt, Max Ever, Rob Dickson, Helena Lisachuk",
+      "role": "",
+      "desc": ""
+    },
+    {
+      "time": "10:00",
+      "dur": "30 min",
+      "title": "How AI is Transforming Intelligent Command Centers in Saudi Arabia's Giga Projects",
+      "speaker": "Hugo Izard, Rodrigo Moreno",
+      "role": "",
+      "desc": ""
+    },
+    {
+      "time": "10:30",
+      "dur": "30 min",
+      "title": "The Future of Telco and Edge: What's Next and Why It Matters",
+      "speaker": "Wei-Yang (WY) Toh, Julie Shen, Sergey Batalin",
+      "role": "Intel",
+      "desc": ""
+    },
+    {
+      "time": "11:30",
+      "dur": "30 min",
+      "title": "The Evolution of Pricing in Telecommunications",
+      "speaker": "Jack Fritz, Nida Kia",
+      "role": "AT&T",
+      "desc": ""
+    },
+    {
+      "time": "12:00",
+      "dur": "30 min",
+      "title": "How Virgin Media O2 is Rebuilding Fraud, Credit Risk & Collections for the Digital Age",
+      "speaker": "George Johnston, Penny Clarke",
+      "role": "Virgin Media O2",
+      "desc": ""
+    },
+    {
+      "time": "13:00",
+      "dur": "30 min",
+      "title": "Daily briefing filming Telco - Duncan Stewart, Paul Lee, Tim Bottke",
+      "speaker": "",
+      "role": "",
+      "desc": ""
+    },
+    {
+      "time": "13:30",
+      "dur": "30 min",
+      "title": "Human-Led and Technology-Enabled: The Future of Client Relationship Management",
+      "speaker": "Kirsten Rhodes, Lashonda Anderson-Williams",
+      "role": "Salesforce",
+      "desc": ""
+    },
+    {
+      "time": "14:00",
+      "dur": "30 min",
+      "title": "Powering the Biggest Stage in Sport",
+      "speaker": "Maria del Mar Bouza-Brey Coronado, Gabriel Martin, Jorge Arahuetes",
+      "role": "",
+      "desc": ""
+    },
+    {
+      "time": "15:00",
+      "dur": "30 min",
+      "title": "Advanced Connectivity: Enabling the Future of Networking",
+      "speaker": "Richard Johnson, Shishir Singh",
+      "role": "HPE",
+      "desc": ""
+    },
+    {
+      "time": "15:30",
+      "dur": "30 min",
+      "title": "Connectivity Driving Manufacturing Transformation Across the Product",
+      "speaker": "Rob Kasegrande, Daniel Lawson",
+      "role": "Verizon",
+      "desc": ""
+    },
+    {
+      "time": "16:30",
+      "dur": "30 min",
+      "title": "From Towers to Forecasts: How Mobile Networks Unlock Hyperlocal Weather Insights",
+      "speaker": "Christoffer von Schantz, Fredrik Borgström, Matthew Roberts",
+      "role": "Skyfora",
+      "desc": ""
+    },
+    {
+      "time": "17:30",
+      "dur": "30 min",
+      "title": "The Dichotomy of AI in the Enterprise",
+      "speaker": "Orlando Setola, Ian Francis, Jody McDermott, Michael Tang, Jas Jaaj",
+      "role": "IBM",
+      "desc": ""
+    }
+  ]
+}
