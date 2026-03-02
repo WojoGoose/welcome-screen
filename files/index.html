@@ -847,7 +847,12 @@ function TheatreOverlay() {
             {st === 'upcoming' && i === firstUpcoming && <span className="upnext-badge">Up Next</span>}
           </div>
           <div className="session-title">{s.title}</div>
-          {(s.speaker || s.role) && <div className="session-speaker">{[s.speaker, s.role].filter(Boolean).join(' \u00b7 ')}</div>}
+          {s.speakers && s.speakers.length > 0
+            ? s.speakers.map((sp, j) => (
+                <div key={j} className="session-speaker">{[sp.name, [sp.position, sp.company].filter(Boolean).join(', ')].filter(Boolean).join(' - ')}</div>
+              ))
+            : (s.speaker || s.role) && <div className="session-speaker">{[s.speaker, s.role].filter(Boolean).join(' \u00b7 ')}</div>
+          }
           {s.desc && <div className="session-desc">{s.desc}</div>}
         </div>
         );
