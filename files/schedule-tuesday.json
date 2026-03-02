@@ -1,102 +1,275 @@
 {
   "headline": "The Theatre",
-  "subtitle": "Today’s Programme",
+  "subtitle": "Today's Programme",
   "sessions": [
     {
       "time": "09:30",
-      "dur": "30 min",
+      "dur": "15 min",
       "title": "Smart Fleet Tracking: Building Intelligence into Connected Logistics Networks",
-      "speaker": "Karsten Schmidt, Max Ever, Rob Dickson, Helena Lisachuk",
+      "speaker": "",
       "role": "",
-      "desc": ""
+      "desc": "",
+      "speakers": [
+        {
+          "name": "Karsten Schmidt",
+          "position": "Director, Live Position",
+          "company": ""
+        },
+        {
+          "name": "Max Ever",
+          "position": "Account Executive",
+          "company": ""
+        },
+        {
+          "name": "Rob Dickson",
+          "position": "Sr. Solution Architect, Transportation",
+          "company": ""
+        },
+        {
+          "name": "Helena Lisachuk",
+          "position": "Partner, IoT lead",
+          "company": ""
+        }
+      ]
     },
     {
       "time": "10:00",
-      "dur": "30 min",
+      "dur": "15 min",
       "title": "How AI is Transforming Intelligent Command Centers in Saudi Arabia's Giga Projects",
-      "speaker": "Hugo Izard, Rodrigo Moreno",
+      "speaker": "",
       "role": "",
-      "desc": ""
+      "desc": "",
+      "speakers": [
+        {
+          "name": "Hugo Izard",
+          "position": "Partner, Technology & Transformation, Cyber",
+          "company": "Deloitte Spain"
+        },
+        {
+          "name": "Rodrigo Moreno",
+          "position": "Partner, Technology & Transformation, Engineering, AI & Data",
+          "company": "Deloitte Spain"
+        }
+      ]
     },
     {
       "time": "10:30",
-      "dur": "30 min",
+      "dur": "15 min",
       "title": "The Future of Telco and Edge: What's Next and Why It Matters",
-      "speaker": "Wei-Yang (WY) Toh, Julie Shen, Sergey Batalin",
-      "role": "Intel",
-      "desc": ""
+      "speaker": "",
+      "role": "",
+      "desc": "",
+      "speakers": [
+        {
+          "name": "Wei-Yang (WY) Toh",
+          "position": "GM - Ecosystem Dev Org",
+          "company": "Intel"
+        },
+        {
+          "name": "Julie Shen",
+          "position": "Intel lead Alliance  partner",
+          "company": "Deloitte Consulting LLP"
+        },
+        {
+          "name": "Sergey Batalin",
+          "position": "Edge leader",
+          "company": "Deloitte Consulting LLP"
+        }
+      ]
     },
     {
       "time": "11:30",
-      "dur": "30 min",
+      "dur": "15 min",
       "title": "The Evolution of Pricing in Telecommunications",
-      "speaker": "Jack Fritz, Nida Kia",
-      "role": "AT&T",
-      "desc": ""
+      "speaker": "",
+      "role": "",
+      "desc": "",
+      "speakers": [
+        {
+          "name": "Jack Fritz",
+          "position": "Principal, Telecommunications",
+          "company": "Deloitte Consulting LLP"
+        },
+        {
+          "name": "Nida Kia",
+          "position": "VP of Consumer Wireless and Broadband Pricing",
+          "company": "AT&T"
+        }
+      ]
     },
     {
       "time": "12:00",
-      "dur": "30 min",
+      "dur": "15 min",
       "title": "How Virgin Media O2 is Rebuilding Fraud, Credit Risk & Collections for the Digital Age",
-      "speaker": "George Johnston, Penny Clarke",
-      "role": "Virgin Media O2",
-      "desc": ""
+      "speaker": "",
+      "role": "",
+      "desc": "",
+      "speakers": [
+        {
+          "name": "George Johnston",
+          "position": "TMT NSE AI lead Partner",
+          "company": "Deloitte UK"
+        },
+        {
+          "name": "Penny Clarke",
+          "position": "Director of Fraud, Credit Risk and Compliance",
+          "company": "Virgin Media O2"
+        }
+      ]
     },
     {
       "time": "13:00",
-      "dur": "30 min",
+      "dur": "15 min",
       "title": "Daily briefing filming Telco - Duncan Stewart, Paul Lee, Tim Bottke",
       "speaker": "",
       "role": "",
-      "desc": ""
+      "desc": "",
+      "speakers": []
     },
     {
       "time": "13:30",
-      "dur": "30 min",
+      "dur": "15 min",
       "title": "Human-Led and Technology-Enabled: The Future of Client Relationship Management",
-      "speaker": "Kirsten Rhodes, Lashonda Anderson-Williams",
-      "role": "Salesforce",
-      "desc": ""
+      "speaker": "",
+      "role": "",
+      "desc": "",
+      "speakers": [
+        {
+          "name": "Kirsten Rhodes",
+          "position": "Chief Client Experience Officer",
+          "company": "Deloitte & Touche LLP"
+        },
+        {
+          "name": "Lashonda Anderson-Williams",
+          "position": "Chief Customer Officer",
+          "company": "Salesforce"
+        }
+      ]
     },
     {
       "time": "14:00",
-      "dur": "30 min",
+      "dur": "15 min",
       "title": "Powering the Biggest Stage in Sport",
-      "speaker": "Maria del Mar Bouza-Brey Coronado, Gabriel Martin, Jorge Arahuetes",
+      "speaker": "",
       "role": "",
-      "desc": ""
+      "desc": "",
+      "speakers": [
+        {
+          "name": "Maria del Mar Bouza-Brey Coronado",
+          "position": "Senior Manager, T&T and Engineering",
+          "company": "Deloitte Spain"
+        },
+        {
+          "name": "Gabriel Martin",
+          "position": "Partner, T&T and Engineering",
+          "company": "Deloitte Spain"
+        },
+        {
+          "name": "Jorge Arahuetes",
+          "position": "Partner in Technology & Transformation, Engineering, AI & Data",
+          "company": "Deloitte Spain"
+        }
+      ]
     },
     {
       "time": "15:00",
-      "dur": "30 min",
+      "dur": "15 min",
       "title": "Advanced Connectivity: Enabling the Future of Networking",
-      "speaker": "Richard Johnson, Shishir Singh",
-      "role": "HPE",
-      "desc": ""
+      "speaker": "",
+      "role": "",
+      "desc": "",
+      "speakers": [
+        {
+          "name": "Richard Johnson",
+          "position": "Managing Director HCI - Advanced Connectivity",
+          "company": "Deloitte Consulting LLP"
+        },
+        {
+          "name": "Shishir Singh",
+          "position": "Sr Vice President and General Manager",
+          "company": "HPE"
+        }
+      ]
     },
     {
       "time": "15:30",
-      "dur": "30 min",
+      "dur": "15 min",
       "title": "Connectivity Driving Manufacturing Transformation Across the Product",
-      "speaker": "Rob Kasegrande, Daniel Lawson",
-      "role": "Verizon",
-      "desc": ""
+      "speaker": "",
+      "role": "",
+      "desc": "",
+      "speakers": [
+        {
+          "name": "Rob Kasegrande",
+          "position": "Principal, Telecommunications",
+          "company": "Deloitte Consulting LLP"
+        },
+        {
+          "name": "Daniel Lawson",
+          "position": "SVP, Global Solutions",
+          "company": "Verizon"
+        }
+      ]
     },
     {
       "time": "16:30",
-      "dur": "30 min",
+      "dur": "15 min",
       "title": "From Towers to Forecasts: How Mobile Networks Unlock Hyperlocal Weather Insights",
-      "speaker": "Christoffer von Schantz, Fredrik Borgström, Matthew Roberts",
-      "role": "Skyfora",
-      "desc": ""
+      "speaker": "",
+      "role": "",
+      "desc": "",
+      "speakers": [
+        {
+          "name": "Christoffer von Schantz",
+          "position": "Chief Partner Officer ex- telco executive",
+          "company": "Skyfora"
+        },
+        {
+          "name": "Fredrik Borgström",
+          "position": "CEO",
+          "company": "Skyfora"
+        },
+        {
+          "name": "Matthew Roberts",
+          "position": "Partner, TMT",
+          "company": "Deloitte UK"
+        }
+      ]
     },
     {
       "time": "17:30",
-      "dur": "30 min",
+      "dur": "15 min",
       "title": "The Dichotomy of AI in the Enterprise",
-      "speaker": "Orlando Setola, Ian Francis, Jody McDermott, Michael Tang, Jas Jaaj",
-      "role": "IBM",
-      "desc": ""
+      "speaker": "",
+      "role": "",
+      "desc": "",
+      "speakers": [
+        {
+          "name": "Orlando Setola",
+          "position": "Global LCSP IBM and Red Hat",
+          "company": "Deloitte Transactions and Business Analytics LLP"
+        },
+        {
+          "name": "Ian Francis",
+          "position": "Principal Product Manager - watsonx.governance",
+          "company": "IBM"
+        },
+        {
+          "name": "Jody McDermott",
+          "position": "Telco leader",
+          "company": "Deloitte Canada"
+        },
+        {
+          "name": "Michael Tang",
+          "position": "TMT leader",
+          "company": "Deloitte Canada"
+        },
+        {
+          "name": "Jas Jaaj",
+          "position": "Global AI Markets, Ecosystem & Alliances leader",
+          "company": "Deloitte Global"
+        }
+      ]
     }
   ]
 }

@@ -1,110 +1,275 @@
 {
   "headline": "The Theatre",
-  "subtitle": "Today’s Programme",
+  "subtitle": "Today's Programme",
   "sessions": [
     {
       "time": "09:30",
-      "dur": "30 min",
+      "dur": "15 min",
       "title": "The Invisible Backbone: How Space is Powering the World's Connectivity",
-      "speaker": "Brett Loubert",
+      "speaker": "",
       "role": "",
-      "desc": ""
+      "desc": "",
+      "speakers": [
+        {
+          "name": "Brett Loubert",
+          "position": "Principal",
+          "company": "Deloitte Consulting LLP"
+        }
+      ]
     },
     {
       "time": "10:00",
-      "dur": "30 min",
+      "dur": "15 min",
       "title": "Deloitte Geospatial Digital Infrastructure Tool",
-      "speaker": "Carlos Moreno, Pau Puig Gabarro",
-      "role": "IDB Inter-American Development Bank",
-      "desc": ""
+      "speaker": "",
+      "role": "",
+      "desc": "",
+      "speakers": [
+        {
+          "name": "Carlos Moreno",
+          "position": "Director, Technology & Transformation, Engineering, AI & Data, TMT",
+          "company": "Deloitte Spain"
+        },
+        {
+          "name": "Pau Puig Gabarro",
+          "position": "Especialista senior en telecomunicaciones, Inter-American Development Bank",
+          "company": "IDB Inter-American Development Bank"
+        }
+      ]
     },
     {
       "time": "10:30",
-      "dur": "30 min",
+      "dur": "15 min",
       "title": "Agentic ERP: From Automation to Autonomous",
-      "speaker": "Alex Jackson, Jag Bandla, Martijn Wijffelaars, Caleb Jones",
-      "role": "UiPath",
-      "desc": ""
+      "speaker": "",
+      "role": "",
+      "desc": "",
+      "speakers": [
+        {
+          "name": "Alex Jackson",
+          "position": "Partner,  Finance leader",
+          "company": "Deloitte & Touche LLP"
+        },
+        {
+          "name": "Jag Bandla",
+          "position": "Principal, Chief AgenticERP Architect",
+          "company": "Deloitte Consulting LLP"
+        },
+        {
+          "name": "Martijn Wijffelaars",
+          "position": "Office of the CFO Product Leader",
+          "company": "UiPath"
+        },
+        {
+          "name": "Caleb Jones",
+          "position": "VP, Industry Executive, Finance Area",
+          "company": "UiPath"
+        }
+      ]
     },
     {
       "time": "11:00",
-      "dur": "30 min",
+      "dur": "15 min",
       "title": "Agentic Advantage: Charting the Smarter Path to Enterprise AI",
-      "speaker": "China Widener",
+      "speaker": "",
       "role": "",
-      "desc": ""
+      "desc": "",
+      "speakers": [
+        {
+          "name": "China Widener",
+          "position": "Vice Chair and US Technology, Media & Telecom Industry leader",
+          "company": "Deloitte Consulting LLP"
+        }
+      ]
     },
     {
       "time": "11:30",
-      "dur": "30 min",
+      "dur": "15 min",
       "title": "Beyond Hardware: AI-Driven Transformation and the Future of Work at HP",
-      "speaker": "Girija Krishnamurthy, Faisal Masud",
-      "role": "HP Digital Services",
-      "desc": ""
+      "speaker": "",
+      "role": "",
+      "desc": "",
+      "speakers": [
+        {
+          "name": "Girija Krishnamurthy",
+          "position": "Global Technology Sector leader",
+          "company": "Deloitte Global"
+        },
+        {
+          "name": "Faisal Masud",
+          "position": "President",
+          "company": "HP Digital Services"
+        }
+      ]
     },
     {
       "time": "12:00",
-      "dur": "30 min",
+      "dur": "15 min",
       "title": "Global Digital Media Consumers: Same Behaviours, Different Realities?",
-      "speaker": "Danny Ledger, Ben Stanton, Peter Corbett",
+      "speaker": "",
       "role": "",
-      "desc": ""
+      "desc": "",
+      "speakers": [
+        {
+          "name": "Danny Ledger",
+          "position": "principal",
+          "company": "Deloitte US"
+        },
+        {
+          "name": "Ben Stanton",
+          "position": "TMT Insights Lead, Deloitte UK",
+          "company": "Deloitte UK"
+        },
+        {
+          "name": "Peter Corbett",
+          "position": "Partner, Strategy risk and transactions",
+          "company": "Deloitte Australia"
+        }
+      ]
     },
     {
       "time": "12:30",
-      "dur": "30 min",
+      "dur": "15 min",
       "title": "BSS and OSS in an Agentic AI World",
-      "speaker": "Hugo Pinto, Raul Silva",
+      "speaker": "",
       "role": "",
-      "desc": ""
+      "desc": "",
+      "speakers": [
+        {
+          "name": "Hugo Pinto",
+          "position": "Partner, Telecoms Global Specialty Center Head",
+          "company": "Deloitte Portugal"
+        },
+        {
+          "name": "Raul Silva",
+          "position": "Associate Partner, Deloitte Telecoms Global Specialty Center",
+          "company": "Deloitte Portugal"
+        }
+      ]
     },
     {
       "time": "13:00",
-      "dur": "30 min",
+      "dur": "15 min",
       "title": "Daily Briefing: featuring Duncan Stewart, Paul Lee and Girija Krishnamurthy on AI & Data Centers",
       "speaker": "",
       "role": "",
-      "desc": ""
+      "desc": "",
+      "speakers": []
     },
     {
       "time": "14:30",
-      "dur": "30 min",
+      "dur": "15 min",
       "title": "Smarter Decisions, Faster Outcomes: AI Agents in Financial Operations",
-      "speaker": "Abdi Goodarzi, Slyvia Hooks",
-      "role": "HPE",
-      "desc": ""
+      "speaker": "",
+      "role": "",
+      "desc": "",
+      "speakers": [
+        {
+          "name": "Abdi Goodarzi",
+          "position": "principal",
+          "company": "Deloitte LLP"
+        },
+        {
+          "name": "Slyvia Hooks",
+          "position": "Global Marketing & Communications Prod and Solution Mktg",
+          "company": "HPE"
+        }
+      ]
     },
     {
       "time": "15:00",
-      "dur": "30 min",
+      "dur": "15 min",
       "title": "Agentic AI Blueprint in Action: Accelerating Telco Transformation",
-      "speaker": "Jody McDermott, Baris Sarer, Guy Lupo, Ricardo Dinis",
-      "role": "TM Forum / NOS [EP1]",
-      "desc": ""
+      "speaker": "",
+      "role": "",
+      "desc": "",
+      "speakers": [
+        {
+          "name": "Jody McDermott",
+          "position": "Telecom Subsector leader",
+          "company": "Deloitte Canada"
+        },
+        {
+          "name": "Baris Sarer",
+          "position": "TMT AI Leader",
+          "company": "Deloitte US"
+        },
+        {
+          "name": "Guy Lupo",
+          "position": "AI & Data Mission, Leader",
+          "company": "TM Forum"
+        },
+        {
+          "name": "Ricardo Dinis",
+          "position": "Network Engineering Inoovation Manager",
+          "company": "NOS [EP1]"
+        }
+      ]
     },
     {
       "time": "16:00",
-      "dur": "30 min",
+      "dur": "15 min",
       "title": "Reimagining Telecom in the Age of AI",
-      "speaker": "Jack Fritz, Scott Lawrence",
-      "role": "Verizon Business",
-      "desc": ""
+      "speaker": "",
+      "role": "",
+      "desc": "",
+      "speakers": [
+        {
+          "name": "Jack Fritz",
+          "position": "Chief Product Officer Verizon Business, Deloitte Consulting LLP",
+          "company": ""
+        },
+        {
+          "name": "Scott Lawrence",
+          "position": "SVP Chief Product Officer",
+          "company": "Verizon Business"
+        }
+      ]
     },
     {
       "time": "16:30",
-      "dur": "30 min",
+      "dur": "15 min",
       "title": "Securing the Future: Building and Protecting Important Infrastructure for Agentic AI",
-      "speaker": "Patrick Jehu, Jeff Schultz",
-      "role": "Cisco",
-      "desc": ""
+      "speaker": "",
+      "role": "",
+      "desc": "",
+      "speakers": [
+        {
+          "name": "Patrick Jehu",
+          "position": "Technology, Media & Telecom Operate leader",
+          "company": "Deloitte Global"
+        },
+        {
+          "name": "Jeff Schultz",
+          "position": "SVP, Portfolio Strategy",
+          "company": "Cisco"
+        }
+      ]
     },
     {
       "time": "17:30",
-      "dur": "30 min",
+      "dur": "15 min",
       "title": "Leading at AI Speed: Adaptive Leadership in the Agentic Era",
-      "speaker": "Tim Bottke, Jeff Schultz, Hiliary Horn",
-      "role": "Cisco",
-      "desc": ""
+      "speaker": "",
+      "role": "",
+      "desc": "",
+      "speakers": [
+        {
+          "name": "Tim Bottke",
+          "position": "Global Telecom, Media & Entertainment Sector leader",
+          "company": "Deloitte Global"
+        },
+        {
+          "name": "Jeff Schultz",
+          "position": "SVP Portfolio Strategy",
+          "company": "Cisco"
+        },
+        {
+          "name": "Hiliary Horn",
+          "position": "Managing Director, Customer & Marketing, Consulting",
+          "company": "Deloitte Global"
+        }
+      ]
     }
   ]
 }
